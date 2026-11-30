@@ -1,178 +1,60 @@
 <!-- Full-Screen Background Canvas -->
 <canvas
   id="hero-canvas"
-  class="fixed inset-0 w-full h-full pointer-events-none z-0"
+  class="fixed inset-0 w-full h-full pointer-events-none z-0 bg-[#04050a]"
 ></canvas>
-<div class="fixed inset-0 bg-slate-50/70 dark:bg-obsidian/85 pointer-events-none z-0 transition-colors duration-300"></div>
+<!-- CRT Scanline & Vignette Overlay -->
+<div class="fixed inset-0 pointer-events-none z-[1] bg-[radial-gradient(circle_at_center,transparent_35%,rgba(3,4,10,0.88)_100%)]"></div>
+<div
+  class="fixed inset-0 pointer-events-none z-[1] opacity-20"
+  style="background: repeating-linear-gradient(0deg, rgba(0, 243, 255, 0.12) 0px, rgba(0, 243, 255, 0.12) 1px, transparent 1px, transparent 3px);"
+></div>
 
 <!-- Hero Section -->
-<section class="relative min-h-[90vh] flex items-center pt-20 overflow-hidden border-b border-slate-200 dark:border-white/10 transition-colors duration-300">
-  <div class="relative z-10 max-w-6xl mx-auto px-6 py-16 grid lg:grid-cols-12 gap-10 items-center">
-    <div class="lg:col-span-8 space-y-6">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-200 dark:bg-white/5 border border-slate-300 dark:border-white/10 font-mono text-xs text-cyan-700 dark:text-cyan-300">
-        <span>RENDERTHREAD::ACTIVE</span>
-        <span class="text-slate-400 dark:text-slate-500">//</span>
-        <span>GRAPHICS AND ENGINE PROGRAMMER</span>
-      </div>
-
-      <h1 class="text-5xl sm:text-6xl font-fascinate tracking-tight text-slate-900 dark:text-white leading-tight">
-        Hestia Graphics
-      </h1>
-
-      <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
-        Graphics and Engine Programmer specializing in low-level graphics
-        pipelines, custom rendertech, and performance optimizations.
-      </p>
-
-      <!-- Tech Badges with Independent SVGs -->
-      <div class="flex flex-wrap gap-2 pt-1 font-mono text-xs">
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-cyan-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/unrealengine.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/unrealengine.svg');"
-          ></i>
-          Unreal Engine
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-red-600 dark:text-red-500"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nintendoswitch.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nintendoswitch.svg');"
-          ></i>
-          Switch
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-16 h-4 svg-icon text-red-600"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nintendo.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nintendo.svg'); -webkit-mask-size: cover; mask-size: cover;"
-          ></i>
-          NVN2
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-12 h-4 svg-icon text-red-600"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/vulkan.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/vulkan.svg'); -webkit-mask-size: cover; mask-size: cover"
-          ></i>
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-cyan-600 dark:text-green-500"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/windows.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/windows.svg');"
-          ></i>
-          DirectX 12
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-blue-500 dark:text-blue-400"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/c.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/c.svg');"
-          ></i>
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-blue-500 dark:text-blue-400"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cplusplus.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cplusplus.svg');"
-          ></i>
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-orange-600 dark:text-orange-500"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/rust.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/rust.svg');"
-          ></i>
-          Rust
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-8 h-4 svg-icon text-cyan-600 dark:text-cyan-400"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/go.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/go.svg'); -webkit-mask-size: cover; mask-size: cover"
-          ></i>
-        </span>
-        <!-- <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-yellow-500"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linux.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linux.svg');"
-          ></i>
-          Linux
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-blue-600 dark:text-blue-500"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/fedora.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/fedora.svg');"
-          ></i>
-          Fedora
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-red-600 dark:text-red-500"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/redhat.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/redhat.svg');"
-          ></i>
-          Red Hat
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-orange-600"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/ubuntu.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/ubuntu.svg');"
-          ></i>
-          Ubuntu
-        </span>
-        <span class="badge flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-white/80 dark:bg-surface/90 border border-slate-300 dark:border-white/10 text-slate-700 dark:text-slate-300">
-          <i
-            class="w-4 h-4 svg-icon text-blue-500 dark:text-blue-400"
-            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/windows.svg'); mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/windows.svg');"
-          ></i>
-          Windows
-        </span> -->
-      </div>
-
-      <div class="flex flex-wrap gap-4 pt-3 font-mono">
-        <a
-          href="#industry"
-          class="px-6 py-3 rounded-lg bg-accent hover:bg-cyan-500 text-white dark:text-obsidian font-semibold text-sm transition-all shadow-lg shadow-accent/20"
-        >
-          View Industry Work
-        </a>
-        <a
-          href="#projects"
-          class="px-6 py-3 rounded-lg bg-slate-200 dark:bg-white/5 hover:bg-slate-300 dark:hover:bg-white/10 border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white font-medium text-sm transition-all"
-        >
-          Personal &amp; Tooling Projects
-        </a>
-      </div>
+<section class="relative z-[2] min-h-screen flex items-center justify-center overflow-hidden bg-transparent text-white">
+  <div class="relative z-10 max-w-4xl mx-auto px-6 text-center flex flex-col items-center space-y-6">
+    <!-- Cyberpunk Status Pill -->
+    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-none border border-pink-500/50 bg-pink-500/10 backdrop-blur-md font-mono text-xs tracking-widest text-pink-400 uppercase shadow-[0_0_15px_rgba(236,72,153,0.25)]">
+      <span class="w-2 h-2 bg-pink-500 animate-ping"></span>
+      <span>SYSTEM_BUILD // UNDER_CONSTRUCTION</span>
     </div>
 
-    <!-- Telemetry HUD -->
-    <div class="lg:col-span-4">
-      <div class="viewport-frame p-5 rounded-xl bg-white/60 dark:bg-surface/85 backdrop-blur-md space-y-4 font-mono text-xs shadow-2xl">
-        <div class="flex items-center justify-between gap-4 text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-white/10 pb-3">
-          <span class="shrink-0">ENGINEER_STATUS</span>
-          <span class="text-emerald-600 dark:text-emerald-400 text-right">
-            ACTIVE
-          </span>
-        </div>
-        <div class="space-y-2.5 text-slate-700 dark:text-slate-300">
-          <div class="flex justify-between items-start gap-2">
-            <span class="text-slate-500 shrink-0">STUDIO</span>
-            <span class="text-cyan-700 dark:text-cyan-300 text-right">
-              Red Kite Games
-            </span>
-          </div>
-          <div class="flex justify-between items-start gap-2">
-            <span class="text-slate-500 shrink-0">EDUCATION</span>
-            <span class="text-right">Computer Science</span>
-          </div>
-          <div class="flex justify-between items-start gap-2">
-            <span class="text-slate-500 shrink-0">SPECIALIZATION</span>
-            <span class="text-right">
-              High Performance Graphics &amp Games Engineering
-            </span>
-          </div>
-          <div class="flex justify-between items-start gap-2">
-            <span class="text-slate-500 shrink-0">ALMA MATER</span>
-            <span class="text-right">University of Leeds</span>
-          </div>
-          <div class="flex justify-between items-start gap-2">
-            <span class="text-slate-500 shrink-0">PRIMARY_FOCUS</span>
-            <span class="text-right">Rendering &amp; Optimizations</span>
-          </div>
-        </div>
+    <!-- Main Title with Cyberpunk Chromatic Glitch Shadow -->
+    <div class="relative group">
+      <h1
+        class="text-5xl sm:text-7xl md:text-8xl font-fascinate tracking-wider text-white uppercase select-none"
+        style="text-shadow: -3px 0 #ff0055, 3px 0 #00f3ff, 0 0 25px rgba(0, 243, 255, 0.45);"
+      >
+        Hestia Graphics
+      </h1>
+    </div>
+
+    <!-- Construction & Redirect Notice -->
+    <div class="max-w-lg mx-auto p-5 border border-cyan-400/30 bg-[#070a14]/80 backdrop-blur-md font-mono text-sm space-y-4 shadow-[0_0_30px_rgba(0,243,255,0.12)] relative">
+      <!-- Corner brackets -->
+      <span class="absolute top-0 left-0 w-2.5 h-2.5 border-t-2 border-l-2 border-cyan-400"></span>
+      <span class="absolute top-0 right-0 w-2.5 h-2.5 border-t-2 border-r-2 border-cyan-400"></span>
+      <span class="absolute bottom-0 left-0 w-2.5 h-2.5 border-b-2 border-l-2 border-cyan-400"></span>
+      <span class="absolute bottom-0 right-0 w-2.5 h-2.5 border-b-2 border-r-2 border-cyan-400"></span>
+
+      <p class="text-slate-300 leading-relaxed">
+        <span class="text-cyan-400">&gt;</span> This page is currently under
+        construction.
+      </p>
+      <p class="text-slate-400 text-xs sm:text-sm">
+        My active portfolio is live at:
+      </p>
+
+      <div class="pt-1">
+        <a
+          href="https://portfolio.hestiagraphics.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-6 py-3 bg-cyan-400/10 hover:bg-cyan-400 text-cyan-300 hover:text-slate-950 border border-cyan-400 font-bold tracking-wider text-xs sm:text-sm uppercase transition-all duration-200 shadow-[0_0_20px_rgba(0,243,255,0.3)] hover:shadow-[0_0_30px_rgba(0,243,255,0.8)]"
+        >
+          <span>portfolio.hestiagraphics.com</span>
+          <span>&#8599;</span>
+        </a>
       </div>
     </div>
   </div>
@@ -184,608 +66,284 @@
   ) as HTMLCanvasElement | null;
 
   if (canvas) {
-    const ctx = canvas.getContext("2d")!;
+    const ctx = canvas.getContext("2d");
 
     if (ctx) {
-      let width: number, height: number;
+      let width = (canvas.width = window.innerWidth);
+      let height = (canvas.height = window.innerHeight);
 
-      function resize() {
+      window.addEventListener("resize", () => {
         if (!canvas) return;
         width = canvas.width = window.innerWidth;
         height = canvas.height = window.innerHeight;
-      }
-      window.addEventListener("resize", resize);
-      resize();
-
-      const t = (1 + Math.sqrt(5)) / 2;
-      const SHAPES = {
-        icosahedron: {
-          vertices: [
-            [-1, t, 0],
-            [1, t, 0],
-            [-1, -t, 0],
-            [1, -t, 0],
-            [0, -1, t],
-            [0, 1, t],
-            [0, -1, -t],
-            [0, 1, -t],
-            [t, 0, -1],
-            [t, 0, 1],
-            [-t, 0, -1],
-            [-t, 0, 1],
-          ],
-          edges: [
-            [0, 11],
-            [0, 5],
-            [0, 1],
-            [0, 7],
-            [0, 10],
-            [1, 5],
-            [5, 11],
-            [11, 10],
-            [10, 7],
-            [7, 1],
-            [3, 9],
-            [3, 4],
-            [3, 2],
-            [3, 6],
-            [3, 8],
-            [4, 9],
-            [2, 4],
-            [6, 2],
-            [8, 6],
-            [9, 8],
-            [1, 9],
-            [5, 4],
-            [11, 2],
-            [10, 6],
-            [7, 8],
-          ],
-        },
-        octahedron: {
-          vertices: [
-            [1.4, 0, 0],
-            [-1.4, 0, 0],
-            [0, 1.4, 0],
-            [0, -1.4, 0],
-            [0, 0, 1.4],
-            [0, 0, -1.4],
-          ],
-          edges: [
-            [0, 2],
-            [0, 3],
-            [0, 4],
-            [0, 5],
-            [1, 2],
-            [1, 3],
-            [1, 4],
-            [1, 5],
-            [2, 4],
-            [4, 3],
-            [3, 5],
-            [5, 2],
-          ],
-        },
-        tetrahedron: {
-          vertices: [
-            [1.2, 1.2, 1.2],
-            [-1.2, -1.2, 1.2],
-            [-1.2, 1.2, -1.2],
-            [1.2, -1.2, -1.2],
-          ],
-          edges: [
-            [0, 1],
-            [0, 2],
-            [0, 3],
-            [1, 2],
-            [2, 3],
-            [3, 1],
-          ],
-        },
-      };
-
-      const shapeKeys = Object.keys(SHAPES);
-
-      const mouse: {
-        x: number | null;
-        y: number | null;
-        vx: number;
-        vy: number;
-        active: boolean;
-      } = { x: null, y: null, vx: 0, vy: 0, active: false };
-
-      interface Particle {
-        x: number;
-        y: number;
-        vx: number;
-        vy: number;
-        life: number;
-        maxLife: number;
-        shape: string;
-        color: number[];
-        size: number;
-        rot: number;
-        rotSpeed: number;
-      }
-
-      const trailParticles: Particle[] = [];
-
-      window.addEventListener("mousemove", (e) => {
-        const newX = e.clientX;
-        const newY = e.clientY;
-
-        if (mouse.x !== null && mouse.y !== null) {
-          mouse.vx = newX - mouse.x;
-          mouse.vy = newY - mouse.y;
-        }
-
-        mouse.x = newX;
-        mouse.y = newY;
-        mouse.active = true;
-
-        const particleShapes = ["heart", "star", "sparkle"];
-        const pinks = [
-          [255, 105, 180],
-          [255, 20, 147],
-          [255, 182, 193],
-          [255, 192, 203],
-          [219, 39, 119],
-        ];
-
-        for (let i = 0; i < 2; i++) {
-          trailParticles.push({
-            x: newX + (Math.random() - 0.5) * 20,
-            y: newY + (Math.random() - 0.5) * 20,
-            vx: (Math.random() - 0.5) * 1.5,
-            vy: (Math.random() - 0.5) * 1.5 - 0.5,
-            life: 0,
-            maxLife: 100 + Math.random() * 25,
-            shape:
-              particleShapes[Math.floor(Math.random() * particleShapes.length)],
-            color: pinks[Math.floor(Math.random() * pinks.length)],
-            // color: pinks[Math.floor(Math.random() * pinks.length)],
-            size: 10 + Math.random() * 9,
-            rot: Math.random() * Math.PI * 5,
-            rotSpeed: (Math.random() - 0.5) * 0.3,
-          });
-        }
+        initMatrixDrops();
       });
 
+      const mouse = { x: width / 2, y: height / 2, active: false };
+      window.addEventListener("mousemove", (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+        mouse.active = true;
+      });
       window.addEventListener("mouseleave", () => {
         mouse.active = false;
       });
 
-      // --- DODECAHEDRON PRECALCULATION ---
-      const phi = (1 + Math.sqrt(5)) / 2;
-      const invPhi = 1 / phi;
-      const dodecaVertices = [
-        [-1, -1, -1],
-        [-1, -1, 1],
-        [-1, 1, -1],
-        [-1, 1, 1],
-        [1, -1, -1],
-        [1, -1, 1],
-        [1, 1, -1],
-        [1, 1, 1],
-        [0, -phi, -invPhi],
-        [0, -phi, invPhi],
-        [0, phi, -invPhi],
-        [0, phi, invPhi],
-        [-invPhi, 0, -phi],
-        [-invPhi, 0, phi],
-        [invPhi, 0, -phi],
-        [invPhi, 0, phi],
-        [-phi, -invPhi, 0],
-        [-phi, invPhi, 0],
-        [phi, -invPhi, 0],
-        [phi, invPhi, 0],
-      ];
-      const dodecaEdges: number[][] = [];
-      // Calculate edges automatically based on distance (golden ratio math)
-      for (let i = 0; i < dodecaVertices.length; i++) {
-        for (let j = i + 1; j < dodecaVertices.length; j++) {
-          const dx = dodecaVertices[i][0] - dodecaVertices[j][0];
-          const dy = dodecaVertices[i][1] - dodecaVertices[j][1];
-          const dz = dodecaVertices[i][2] - dodecaVertices[j][2];
-          const dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
-          if (dist > 1.2 && dist < 1.3) {
-            dodecaEdges.push([i, j]);
-          }
+      // --- 1. CYBERPUNK DIGITAL RAIN (GLITCH GLYPHS) ---
+      const chars =
+        "01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン<>/{}[]#%*";
+      const fontSize = 14;
+      let columns = Math.floor(width / fontSize);
+      let drops: number[] = [];
+
+      function initMatrixDrops() {
+        columns = Math.floor(width / fontSize);
+        drops = Array.from({ length: columns }, () => Math.random() * -100);
+      }
+      initMatrixDrops();
+
+      // --- 2. PERSPECTIVE RETRO-SYNTHWAVE TERRAIN GRID ---
+      let gridOffset = 0;
+
+      function drawPerspectiveGrid(time: number) {
+        const horizon = height * 0.56;
+        const fov = 320;
+        const speed = 1.6;
+        gridOffset = (gridOffset + speed) % 40;
+
+        // Horizon Neon Glow
+        const horizonGrad = ctx!.createLinearGradient(
+          0,
+          horizon - 90,
+          0,
+          horizon + 60
+        );
+        horizonGrad.addColorStop(0, "rgba(255, 0, 85, 0)");
+        horizonGrad.addColorStop(0.5, "rgba(255, 0, 85, 0.25)");
+        horizonGrad.addColorStop(0.65, "rgba(0, 243, 255, 0.2)");
+        horizonGrad.addColorStop(1, "rgba(0, 243, 255, 0)");
+        ctx!.fillStyle = horizonGrad;
+        ctx!.fillRect(0, horizon - 90, width, 150);
+
+        // Retro Cyber Sun / Wireframe Core at Horizon
+        const sunRadius = Math.min(width, height) * 0.16;
+        const sunX =
+          width * 0.5 + (mouse.active ? (mouse.x - width / 2) * -0.02 : 0);
+        const sunY = horizon - sunRadius * 0.25;
+
+        ctx!.save();
+        ctx!.beginPath();
+        ctx!.arc(sunX, sunY, sunRadius, Math.PI, 0);
+        const sunGrad = ctx!.createLinearGradient(0, sunY - sunRadius, 0, sunY);
+        sunGrad.addColorStop(0, "rgba(255, 0, 110, 0.45)");
+        sunGrad.addColorStop(1, "rgba(0, 243, 255, 0.1)");
+        ctx!.fillStyle = sunGrad;
+        ctx!.fill();
+
+        // Horizontal slice cutouts through the sun
+        ctx!.fillStyle = "#04050a";
+        for (let i = 1; i < 6; i++) {
+          const sliceY = sunY - (sunRadius / 6) * i;
+          const sliceHeight = i * 1.4;
+          ctx!.fillRect(sunX - sunRadius, sliceY, sunRadius * 2, sliceHeight);
         }
+        ctx!.restore();
+
+        // Draw Perspective Floor Grid
+        ctx!.save();
+        ctx!.beginPath();
+        ctx!.rect(0, horizon, width, height - horizon);
+        ctx!.clip();
+
+        ctx!.strokeStyle = "rgba(0, 243, 255, 0.28)";
+        ctx!.lineWidth = 1;
+
+        // Vertical converging lines
+        const numVLines = 36;
+        const vanishX =
+          width * 0.5 + (mouse.active ? (mouse.x - width / 2) * 0.08 : 0);
+        for (let i = -numVLines; i <= numVLines; i++) {
+          const xBottom = vanishX + i * 95;
+          ctx!.beginPath();
+          ctx!.moveTo(vanishX + i * 6, horizon);
+          ctx!.lineTo(xBottom, height);
+          ctx!.stroke();
+        }
+
+        // Horizontal receding lines
+        for (let z = 1; z < 28; z++) {
+          const zPos = z * 40 - gridOffset;
+          if (zPos <= 1) continue;
+          const perspective = fov / zPos;
+          const y = horizon + perspective * 45;
+          if (y > height) continue;
+
+          const alpha = Math.min(0.65, (y - horizon) / (height - horizon));
+          ctx!.strokeStyle =
+            z % 4 === 0
+              ? `rgba(255, 0, 110, ${alpha * 0.85})`
+              : `rgba(0, 243, 255, ${alpha * 0.55})`;
+          ctx!.beginPath();
+          ctx!.moveTo(0, y);
+          ctx!.lineTo(width, y);
+          ctx!.stroke();
+        }
+        ctx!.restore();
       }
 
-      // Helper to interpolate between two RGB arrays
-      function lerpColor(c1: number[], c2: number[], amt: number) {
-        return [
-          Math.round(c1[0] + (c2[0] - c1[0]) * amt),
-          Math.round(c1[1] + (c2[1] - c1[1]) * amt),
-          Math.round(c1[2] + (c2[2] - c1[2]) * amt),
-        ];
-      }
-
-      // --- THE HERO DODECAHEDRON CLASS ---
-      class HeroDodecahedron {
-        x: number = 0;
-        y: number = 0;
-        baseScale: number = 55;
-        targetScale: number = 55;
-        currentScale: number = 55;
-        angleX: number = 0;
-        angleY: number = 0;
-        angleZ: number = 0;
-        alpha: number = 0.8;
-
-        update() {
-          // Keep it anchored 20% from the left, vertically centered
-          this.x = width * 0.1;
-          this.y = height * 0.5;
-
-          // Slow, constant rotation
-          this.angleX += 0.003;
-          this.angleY += 0.005;
-          this.angleZ += 0.002;
-
-          // Check for Hover
-          let isHovered = false;
-          if (mouse.active && mouse.x !== null && mouse.y !== null) {
-            const dist = Math.hypot(mouse.x - this.x, mouse.y - this.y);
-            // Expand hover detection radius proportionally to its size
-            if (dist < this.currentScale * 2.5) {
-              isHovered = true;
-            }
-          }
-
-          // Expand if hovered
-          this.targetScale = isHovered ? 120 : 55;
-          // Smoothly animate the scale
-          this.currentScale += (this.targetScale - this.currentScale) * 0.1;
-        }
-
-        projectVertex([vx, vy, vz]: number[]) {
-          const y1 = vy * Math.cos(this.angleX) - vz * Math.sin(this.angleX);
-          const z1 = vy * Math.sin(this.angleX) + vz * Math.cos(this.angleX);
-          const x2 = vx * Math.cos(this.angleY) + z1 * Math.sin(this.angleY);
-          const z2 = -vx * Math.sin(this.angleY) + z1 * Math.cos(this.angleY);
-          const x3 = x2 * Math.cos(this.angleZ) - y1 * Math.sin(this.angleZ);
-          const y3 = x2 * Math.sin(this.angleZ) + y1 * Math.cos(this.angleZ);
-          const perspective = 4 / (4 + z2 * 0.45);
-          return {
-            x: this.x + x3 * this.currentScale * perspective,
-            y: this.y + y3 * this.currentScale * perspective,
-          };
-        }
-
-        draw(isDark: boolean) {
-          const projected = dodecaVertices.map((v) => this.projectVertex(v));
-
-          // Calculate how "hovered" it currently is (0.0 to 1.0) based on scale
-          const hoverRatio = Math.max(
-            0,
-            Math.min(
-              1,
-              (this.currentScale - this.baseScale) / (120 - this.baseScale)
-            )
-          );
-
-          // Define Colors
-          const baseCyan = isDark ? [34, 211, 238] : [6, 182, 212];
-          const highlightPink = isDark ? [244, 114, 182] : [236, 72, 153];
-
-          // Interpolate Colors based on hover
-          const currentColor = lerpColor(baseCyan, highlightPink, hoverRatio);
-          const colorString = `rgba(${currentColor[0]}, ${currentColor[1]}, ${currentColor[2]}, ${this.alpha + hoverRatio * 0.2})`;
-
-          // Setup Canvas Context
-          ctx.shadowBlur = isDark ? 15 + hoverRatio * 15 : 5 + hoverRatio * 10;
-          ctx.shadowColor = colorString;
-          ctx.strokeStyle = colorString;
-          ctx.lineWidth = 2 + hoverRatio * 1;
-
-          // Apply Dotted Lines if hovered
-          if (hoverRatio > 0.05) {
-            const dashLength = 4 + (1 - hoverRatio) * 6;
-            ctx.setLineDash([dashLength, dashLength + 4]);
-          } else {
-            ctx.setLineDash([]);
-          }
-
-          // Draw Edges
-          ctx.beginPath();
-          dodecaEdges.forEach(([i, j]) => {
-            ctx.moveTo(projected[i].x, projected[i].y);
-            ctx.lineTo(projected[j].x, projected[j].y);
-          });
-          ctx.stroke();
-
-          // Reset dash before drawing points so circles aren't dotted
-          ctx.setLineDash([]);
-
-          // Draw Vertices
-          ctx.fillStyle = `rgba(${currentColor[0]}, ${currentColor[1]}, ${currentColor[2]}, ${this.alpha + 0.3})`;
-          projected.forEach((p) => {
-            ctx.beginPath();
-            ctx.arc(p.x, p.y, 3, 0, Math.PI * 2);
-            ctx.fill();
-
-            // If hovered, draw the expanding outer ring
-            if (hoverRatio > 0.01) {
-              ctx.beginPath();
-              ctx.arc(p.x, p.y, 3 + hoverRatio * 8, 0, Math.PI * 2);
-              ctx.stroke();
-            }
-          });
-
-          ctx.shadowBlur = 0;
-        }
-      }
-
-      // --- GENERAL BACKGROUND MESH CLASS ---
-      class BrownianMesh {
-        shape: { vertices: number[][]; edges: number[][] };
+      // --- 3. CHROMATIC GLITCH ARTIFACT BARS ---
+      interface GlitchBar {
         x: number;
         y: number;
+        w: number;
+        h: number;
+        color: string;
+        life: number;
+      }
+      const glitchBars: GlitchBar[] = [];
+
+      function spawnAndDrawGlitches() {
+        if (Math.random() < 0.14) {
+          const isCyan = Math.random() > 0.45;
+          glitchBars.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            w: 30 + Math.random() * 180,
+            h: 1 + Math.random() * 4,
+            color: isCyan
+              ? "rgba(0, 243, 255, 0.45)"
+              : "rgba(255, 0, 95, 0.45)",
+            life: 3 + Math.floor(Math.random() * 6),
+          });
+        }
+
+        for (let i = glitchBars.length - 1; i >= 0; i--) {
+          const g = glitchBars[i];
+          ctx!.fillStyle = g.color;
+          ctx!.fillRect(g.x, g.y, g.w, g.h);
+          g.life--;
+          if (g.life <= 0) glitchBars.splice(i, 1);
+        }
+      }
+
+      // --- 4. FLOATING WIREFRAME DATA SHARDS ---
+      class CyberShard {
+        x: number;
+        y: number;
+        z: number;
+        size: number;
+        rot: number;
+        rotSpeed: number;
         vx: number;
         vy: number;
-        scale: number;
-        alpha: number;
-        angleX: number;
-        angleY: number;
-        angleZ: number;
-        spinX: number;
-        spinY: number;
-        spinZ: number;
+        isPink: boolean;
 
         constructor() {
-          const key = shapeKeys[
-            Math.floor(Math.random() * shapeKeys.length)
-          ] as keyof typeof SHAPES;
-          this.shape = SHAPES[key];
-
           this.x = Math.random() * width;
-          this.y = Math.random() * height;
-          this.vx = (Math.random() - 0.5) * 0.5;
-          this.vy = (Math.random() - 0.5) * 0.5;
-          this.scale = 20 + Math.random() * 38;
-          this.alpha = 0.45 + (this.scale / 58) * 0.45;
-          this.angleX = Math.random() * Math.PI * 2;
-          this.angleY = Math.random() * Math.PI * 2;
-          this.angleZ = Math.random() * Math.PI * 2;
-          this.spinX = (Math.random() - 0.5) * 0.01;
-          this.spinY = (Math.random() - 0.5) * 0.01;
-          this.spinZ = (Math.random() - 0.5) * 0.007;
+          this.y = Math.random() * (height * 0.65);
+          this.z = 0.5 + Math.random() * 1.5;
+          this.size = (6 + Math.random() * 14) * this.z;
+          this.rot = Math.random() * Math.PI * 2;
+          this.rotSpeed = (Math.random() - 0.5) * 0.03;
+          this.vx = (Math.random() - 0.5) * 0.4;
+          this.vy = -0.2 - Math.random() * 0.5;
+          this.isPink = Math.random() > 0.65;
         }
 
         update() {
-          const brownianStrength = 0.2;
-          this.vx += (Math.random() + Math.random() - 1) * brownianStrength;
-          this.vy += (Math.random() + Math.random() - 1) * brownianStrength;
+          this.x += this.vx;
+          this.y += this.vy;
+          this.rot += this.rotSpeed;
 
-          if (mouse.active && mouse.x !== null && mouse.y !== null) {
+          if (mouse.active) {
             const dx = this.x - mouse.x;
             const dy = this.y - mouse.y;
             const dist = Math.hypot(dx, dy);
-            const influenceRadius = 210;
-
-            if (dist < influenceRadius && dist > 0.01) {
-              const falloff = 1 - dist / influenceRadius;
-              const pushForce = falloff * 0.4;
-              this.vx += (dx / dist) * pushForce + mouse.vx * falloff * 0.02;
-              this.vy += (dy / dist) * pushForce + mouse.vy * falloff * 0.02;
-              this.angleX += this.spinX * falloff * 3.5;
-              this.angleY += this.spinY * falloff * 3.5;
+            if (dist < 160 && dist > 1) {
+              this.x += (dx / dist) * 2;
+              this.y += (dy / dist) * 2;
             }
           }
 
-          this.vx *= 0.968;
-          this.vy *= 0.968;
-          this.x += this.vx;
-          this.y += this.vy;
-          this.angleX += this.spinX;
-          this.angleY += this.spinY;
-          this.angleZ += this.spinZ;
-
-          const pad = 100;
-          if (this.x < -pad) this.x = width + pad;
-          if (this.x > width + pad) this.x = -pad;
-          if (this.y < -pad) this.y = height + pad;
-          if (this.y > height + pad) this.y = -pad;
-        }
-
-        projectVertex([vx, vy, vz]: number[]) {
-          const y1 = vy * Math.cos(this.angleX) - vz * Math.sin(this.angleX);
-          const z1 = vy * Math.sin(this.angleX) + vz * Math.cos(this.angleX);
-          const x2 = vx * Math.cos(this.angleY) + z1 * Math.sin(this.angleY);
-          const z2 = -vx * Math.sin(this.angleY) + z1 * Math.cos(this.angleY);
-          const x3 = x2 * Math.cos(this.angleZ) - y1 * Math.sin(this.angleZ);
-          const y3 = x2 * Math.sin(this.angleZ) + y1 * Math.cos(this.angleZ);
-          const perspective = 4 / (4 + z2 * 0.45);
-          return {
-            x: this.x + x3 * this.scale * perspective,
-            y: this.y + y3 * this.scale * perspective,
-          };
-        }
-
-        draw(isDark: boolean) {
-          const projected = this.shape.vertices.map((v) =>
-            this.projectVertex(v)
-          );
-          let highlight = 0;
-
-          if (mouse.active && mouse.x !== null && mouse.y !== null) {
-            const d = Math.hypot(this.x - mouse.x, this.y - mouse.y);
-            if (d < 210) highlight = 1 - d / 210;
+          if (this.y < -30) {
+            this.y = height * 0.65;
+            this.x = Math.random() * width;
           }
+        }
 
-          const baseCyan = isDark ? "34, 211, 238" : "6, 182, 212";
-          const highlightPink = isDark ? "244, 114, 182" : "236, 72, 153";
-          const fillCyan = isDark ? "125, 211, 252" : "2, 132, 199";
-          const fillAmber = isDark ? "253, 224, 71" : "245, 158, 11";
+        draw() {
+          ctx!.save();
+          ctx!.translate(this.x, this.y);
+          ctx!.rotate(this.rot);
+          ctx!.strokeStyle = this.isPink
+            ? "rgba(255, 0, 110, 0.55)"
+            : "rgba(0, 243, 255, 0.5)";
+          ctx!.lineWidth = 1.2;
 
-          ctx.shadowBlur = isDark ? 10 : 5;
-          ctx.shadowColor =
-            highlight > 0.05
-              ? `rgba(${highlightPink}, 0.8)`
-              : `rgba(${baseCyan}, 0.6)`;
-          ctx.strokeStyle =
-            highlight > 0.05
-              ? `rgba(${highlightPink}, ${this.alpha + highlight * 0.5})`
-              : `rgba(${baseCyan}, ${this.alpha})`;
-
-          ctx.lineWidth = 1.8;
-          ctx.beginPath();
-          this.shape.edges.forEach(([i, j]) => {
-            ctx.moveTo(projected[i].x, projected[i].y);
-            ctx.lineTo(projected[j].x, projected[j].y);
-          });
-          ctx.stroke();
-
-          ctx.fillStyle =
-            highlight > 0.05
-              ? `rgba(${fillAmber}, ${0.7 + highlight * 0.3})`
-              : `rgba(${fillCyan}, ${this.alpha + 0.3})`;
-
-          projected.forEach((p) => {
-            ctx.beginPath();
-            ctx.arc(p.x, p.y, 2.5, 0, Math.PI * 2);
-            ctx.fill();
-          });
-
-          ctx.shadowBlur = 0;
+          // Draw diamond / pyramid wireframe
+          ctx!.beginPath();
+          ctx!.moveTo(0, -this.size);
+          ctx!.lineTo(this.size * 0.7, 0);
+          ctx!.lineTo(0, this.size);
+          ctx!.lineTo(-this.size * 0.7, 0);
+          ctx!.closePath();
+          ctx!.moveTo(-this.size * 0.7, 0);
+          ctx!.lineTo(this.size * 0.7, 0);
+          ctx!.stroke();
+          ctx!.restore();
         }
       }
 
-      // Instantiate the specific elements
-      const heroShape = new HeroDodecahedron();
-      const meshes: BrownianMesh[] = Array.from(
-        { length: 34 },
-        () => new BrownianMesh()
-      );
+      const shards = Array.from({ length: 24 }, () => new CyberShard());
 
-      function drawStar(ctx: CanvasRenderingContext2D, size: number) {
-        const points = 5;
-        const outerRadius = size * 0.7;
-        const innerRadius = size * 0.3;
-        ctx.beginPath();
-        for (let i = 0; i < points * 2; i++) {
-          const radius = i % 2 === 0 ? outerRadius : innerRadius;
-          const angle = (i * Math.PI) / points - Math.PI / 2;
-          ctx.lineTo(Math.cos(angle) * radius, Math.sin(angle) * radius);
-        }
-        ctx.closePath();
-        ctx.fill();
-      }
-
-      function drawHeart(ctx: CanvasRenderingContext2D, size: number) {
-        ctx.beginPath();
-        const topCurveHeight = size * 0.3;
-        ctx.moveTo(0, topCurveHeight);
-        ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
-        ctx.bezierCurveTo(-size / 2, size / 2, 0, size * 0.8, 0, size);
-        ctx.bezierCurveTo(
-          0,
-          size * 0.8,
-          size / 2,
-          size / 2,
-          size / 2,
-          topCurveHeight
-        );
-        ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
-        ctx.fill();
-      }
-
-      function drawSparkle(ctx: CanvasRenderingContext2D, size: number) {
-        const s = size * 0.8;
-        ctx.beginPath();
-        ctx.moveTo(0, -s);
-        ctx.quadraticCurveTo(0, 0, s, 0);
-        ctx.quadraticCurveTo(0, 0, 0, s);
-        ctx.quadraticCurveTo(0, 0, -s, 0);
-        ctx.quadraticCurveTo(0, 0, 0, -s);
-        ctx.fill();
-      }
-
-      function drawMouseTrail(isDark: boolean) {
-        for (let i = trailParticles.length - 1; i >= 0; i--) {
-          const p = trailParticles[i];
-          p.life++;
-
-          if (p.life >= p.maxLife) {
-            trailParticles.splice(i, 1);
-            continue;
-          }
-
-          p.x += p.vx;
-          p.y += p.vy;
-          p.rot += p.rotSpeed;
-
-          const lifeRatio = 1 - p.life / p.maxLife;
-          const baseAlpha = lifeRatio * 4;
-
-          ctx.fillStyle = `rgba(${p.color[0]}, ${p.color[1]}, ${p.color[2]}, ${baseAlpha})`;
-          ctx.shadowBlur = isDark ? 18 : 12;
-          ctx.shadowColor = `rgba(${p.color[0]}, ${p.color[1]}, ${p.color[2]}, ${baseAlpha})`;
-
-          ctx.save();
-          ctx.translate(p.x, p.y);
-          ctx.rotate(p.rot);
-
-          if (p.shape === "star") drawStar(ctx, p.size);
-          else if (p.shape === "heart") {
-            ctx.translate(0, -p.size * 0.35);
-            drawHeart(ctx, p.size);
-          } else drawSparkle(ctx, p.size);
-
-          ctx.restore();
-        }
-
-        ctx.shadowBlur = 0;
-
-        if (mouse.active && mouse.x !== null && mouse.y !== null) {
-          const grad = ctx.createRadialGradient(
-            mouse.x,
-            mouse.y,
-            0,
-            mouse.x,
-            mouse.y,
-            35
-          );
-          if (isDark) {
-            grad.addColorStop(0, "rgba(255, 105, 180, 0.4)");
-            grad.addColorStop(1, "rgba(236, 72, 153, 0)");
-          } else {
-            grad.addColorStop(0, "rgba(217, 119, 6, 0.3)");
-            grad.addColorStop(1, "rgba(219, 39, 119, 0)");
-          }
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.arc(mouse.x, mouse.y, 35, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      }
-
+      // --- RENDER LOOP ---
+      let frame = 0;
       function animate() {
-        ctx.clearRect(0, 0, width, height);
-        mouse.vx *= 0.85;
-        mouse.vy *= 0.85;
-        const isDark = document.documentElement.classList.contains("dark");
+        frame++;
+        // Trailing fade for cyberpunk motion blur
+        ctx!.fillStyle = "rgba(4, 5, 10, 0.35)";
+        ctx!.fillRect(0, 0, width, height);
 
-        // Update and draw the Hero Shape
-        heroShape.update();
-        heroShape.draw(isDark);
+        // Draw subtle digital rain in upper sky
+        ctx!.font = `${fontSize}px monospace`;
+        for (let i = 0; i < drops.length; i++) {
+          if (i % 2 !== 0) continue; // Keep sparse so it doesn't clutter text
+          const text = chars[Math.floor(Math.random() * chars.length)];
+          const x = i * fontSize;
+          const y = drops[i] * fontSize;
 
-        // Ensure line dashes are reset for the standard meshes
-        ctx.setLineDash([]);
+          if (y < height * 0.56) {
+            ctx!.fillStyle =
+              Math.random() > 0.92
+                ? "rgba(255, 0, 110, 0.5)"
+                : "rgba(0, 243, 255, 0.16)";
+            ctx!.fillText(text, x, y);
+          }
 
-        // Update and draw regular meshes
-        for (const mesh of meshes) {
-          mesh.update();
-          mesh.draw(isDark);
+          if (y > height * 0.56 && Math.random() > 0.975) {
+            drops[i] = 0;
+          }
+          drops[i] += 0.45;
         }
 
-        drawMouseTrail(isDark);
+        // Draw synthwave perspective terrain
+        drawPerspectiveGrid(frame);
+
+        // Draw floating wireframe shards
+        for (const shard of shards) {
+          shard.update();
+          shard.draw();
+        }
+
+        // Draw random horizontal glitch tears
+        spawnAndDrawGlitches();
+
         requestAnimationFrame(animate);
       }
 
+      // Initial clear
+      ctx.fillStyle = "#04050a";
+      ctx.fillRect(0, 0, width, height);
       animate();
     }
   }
